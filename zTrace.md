@@ -2,7 +2,7 @@ Welcome to ztrace
 
 # Motivation
 
-This is a minimalistic / proof-of-concept raytracer and educational code. That is (1) educational for my person, just to do some coding once in a while and (2) may be educational for you, checking out how a raytracer works in principal. Currently the project is undergoing some refactoring, before I continue adding new stuff.
+This is a minimalistic / proof-of-concept raytracer and educational code. That is (1) educational for my person, just to do some coding once in a while and (2) may be educational for you, checking out how a raytracer works in principal. Currently, the project is undergoing some heavy refactoring. In the future (after I feel the code is useable again), I will continue adding new stuff.
 
 # Plan / next steps
 
