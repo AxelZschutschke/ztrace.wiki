@@ -1,0 +1,23 @@
+Welcome to ztrace
+
+# Motivation
+
+This is a minimalistic / proof-of-concept raytracer and educational code. That is (1) educational for my person, just to do some coding once in a while and (2) may be educational for you, checking out how a raytracer works in principal. Currently the project is undergoing some refactoring, before I continue adding new stuff.
+
+# Plan / next steps
+
+1. Refactor code to be readable
+1. Add documentation where needed
+1. New features:
+ * Add new types of objects (triangles, ...)
+ * Add textures
+ * Add read-function for pm3d files
+1. Long-term: want to add raytracing support for gaseous phase
+ * Schlieren imagery
+ * Chemiluminescence
+
+# Prerequirements
+
+1. Compiler with C++14 support (Clang, Gcc are tested)
+1. [googletest](https://github.com/google/googletest) for testing
+
