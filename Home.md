@@ -18,6 +18,11 @@ This is a minimalistic / proof-of-concept raytracer and educational code. That i
 
 # Prerequirements
 
-1. Compiler with C++14 support (Clang, Gcc are tested)
+1. Compiler with C++14 support (Clang, Gcc, MSVC (Visual Studio 2015) are tested)
 1. [googletest](https://github.com/google/googletest) for testing
 
+# Visual Studio
+
+Project is managed using CMake for cross-platform use. This means, that Visual Studio project files are created using CMake itself. Please acquire CMake for Windows and in PowerShell type 
+
+cmake -G "Visual Studio [VER] [ARCH]" [SOURCE-DIR]
